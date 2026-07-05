@@ -1,0 +1,11 @@
+{
+  "type": "machine_model",
+  "name": "Qidi Tech I-Fast",
+  "nozzle_diameter": "0.2;0.4;0.6",
+  "bed_model": "M5-Example-bed.stl",
+  "bed_texture": "M5-Example-texture.svg",
+  "model_id": "V1234",
+  "family": "Test Printers",
+  "machine_tech": "FFF",
+  "default_materials": "Example Generic PLA;Example Generic PETG"
+}
