@@ -28,7 +28,7 @@
 		"Direct Drive Standard"
 	],
 	"from": "User",
-	"inherits": "Generic Marlin",
+	"inherits": "Qidi X-Max 0.4 nozzle",
 	"instantiation": "printer",
 	"long_retractions_when_cut": [
 		"0",
