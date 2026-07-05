@@ -28,7 +28,7 @@
 		"Direct Drive Standard"
 	],
 	"from": "User",
-	"inherits": "Qidi X-Max 0.4 nozzle",
+	"inherits": "Qidi X-Max",
 	"instantiation": "printer",
 	"long_retractions_when_cut": [
 		"0",
