@@ -28,7 +28,7 @@
 		"Direct Drive Standard"
 	],
 	"from": "User",
-	"inherits": "MyMarlin 0.4 nozzle",
+	"inherits": "Generic Marlin",
 	"instantiation": "printer",
 	"long_retractions_when_cut": [
 		"0",
